@@ -1,0 +1,8 @@
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Next.js 15: Netlify auto-detects and uses OpenNext adapter.
+# No publish directory needed - OpenNext handles the output.

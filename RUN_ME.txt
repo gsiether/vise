@@ -1,0 +1,20 @@
+========================================
+  VISE - How to Run
+========================================
+
+RECOMMENDED: Double-click  start.bat
+
+1. Go to:  Desktop\TOP SECRET\saving-saving\benchmark
+2. Double-click:  start.bat
+3. Wait ~10 seconds for the server to start
+4. Open:  http://localhost:3000
+
+PAGES:
+  /              - Landing page
+  /demo          - App demo (Welcome -> Onboarding -> Dashboard)
+  /demo/record    - Demo for recording (goes straight to dashboard)
+
+TROUBLESHOOTING:
+  - 500 error? Close ALL terminal windows, then run start.bat again
+  - Antivirus blocking? Add this folder to exclusions
+  - See TROUBLESHOOTING.md for more

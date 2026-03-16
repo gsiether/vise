@@ -1,0 +1,18 @@
+To run Vise:
+
+1. STOP any running server (Ctrl+C or close the terminal)
+
+2. Double-click:  start.bat
+   (Or in terminal: cd "C:\Users\guyal\Desktop\TOP SECRET\saving-saving\benchmark" then npm run dev)
+
+3. Open:  http://localhost:3000
+
+4. Pages:
+   - /             Landing page with waitlist
+   - /demo         Full demo: Welcome -> Onboarding -> Dashboard
+   - /demo/record  Recording demo: straight to dashboard with sample data
+
+If you get 500 errors or "Something went wrong":
+  - Close ALL terminals running npm/Node
+  - Run start.bat again
+  - See TROUBLESHOOTING.md
